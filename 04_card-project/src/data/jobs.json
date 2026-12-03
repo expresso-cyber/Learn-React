@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "logo": "https://cdn.simpleicons.org/amazon/000000",
+    "company": "Amazon",
+    "postedAt": "5 days ago",
+    "title": "Senior UI/UX Designer",
+    "jobType": "Part-Time",
+    "experienceLevel": "Senior Level",
+    "rate": "$120/hr",
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 2,
+    "logo": "https://cdn.simpleicons.org/google/4285F4",
+    "company": "Google",
+    "postedAt": "2 days ago",
+    "title": "Product Designer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Mid Level",
+    "rate": "$95/hr",
+    "location": "Bengaluru, India"
+  },
+  {
+    "id": 3,
+    "logo": "https://cdn.simpleicons.org/adobe/FF0000",
+    "company": "Adobe",
+    "postedAt": "1 day ago",
+    "title": "Creative UI Designer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Senior Level",
+    "rate": "$110/hr",
+    "location": "Noida, India"
+  },
+  {
+    "id": 4,
+    "logo": "https://cdn.simpleicons.org/microsoft/00A4EF",
+    "company": "Microsoft",
+    "postedAt": "3 days ago",
+    "title": "Frontend Developer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Mid Level",
+    "rate": "$100/hr",
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 5,
+    "logo": "https://cdn.simpleicons.org/figma/F24E1E",
+    "company": "Figma",
+    "postedAt": "Today",
+    "title": "Junior UI Designer",
+    "jobType": "Part-Time",
+    "experienceLevel": "Junior Level",
+    "rate": "$65/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 6,
+    "logo": "https://cdn.simpleicons.org/airbnb/FF5A5F",
+    "company": "Airbnb",
+    "postedAt": "4 days ago",
+    "title": "UX Researcher",
+    "jobType": "Full-Time",
+    "experienceLevel": "Senior Level",
+    "rate": "$105/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 7,
+    "logo": "https://cdn.simpleicons.org/spotify/1DB954",
+    "company": "Spotify",
+    "postedAt": "6 days ago",
+    "title": "Product Experience Designer",
+    "jobType": "Contract",
+    "experienceLevel": "Mid Level",
+    "rate": "$85/hr",
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 8,
+    "logo": "https://cdn.simpleicons.org/canva/00C4CC",
+    "company": "Canva",
+    "postedAt": "1 week ago",
+    "title": "Visual Communication Designer",
+    "jobType": "Part-Time",
+    "experienceLevel": "Junior Level",
+    "rate": "$60/hr",
+    "location": "Pune, India"
+  },
+  {
+    "id": 9,
+    "logo": "https://cdn.simpleicons.org/netflix/E50914",
+    "company": "Netflix",
+    "postedAt": "2 days ago",
+    "title": "Motion Graphics Designer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Senior Level",
+    "rate": "$115/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 10,
+    "logo": "https://cdn.simpleicons.org/apple/000000",
+    "company": "Apple",
+    "postedAt": "3 hours ago",
+    "title": "Product Interface Designer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Mid Level",
+    "rate": "$105/hr",
+    "location": "Bengaluru, India"
+  },
+  {
+    "id": 11,
+    "logo": "https://cdn.simpleicons.org/meta/0866FF",
+    "company": "Meta",
+    "postedAt": "8 days ago",
+    "title": "UX Engineer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Senior Level",
+    "rate": "$125/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 12,
+    "logo": "https://cdn.simpleicons.org/uber/000000",
+    "company": "Uber",
+    "postedAt": "Yesterday",
+    "title": "Mobile UI Designer",
+    "jobType": "Contract",
+    "experienceLevel": "Mid Level",
+    "rate": "$90/hr",
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 13,
+    "logo": "https://cdn.simpleicons.org/slack/4A154B",
+    "company": "Slack",
+    "postedAt": "4 days ago",
+    "title": "Design Systems Specialist",
+    "jobType": "Full-Time",
+    "experienceLevel": "Senior Level",
+    "rate": "$110/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 14,
+    "logo": "https://cdn.simpleicons.org/notion/000000",
+    "company": "Notion",
+    "postedAt": "2 weeks ago",
+    "title": "Product Design Intern",
+    "jobType": "Part-Time",
+    "experienceLevel": "Internship",
+    "rate": "$35/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 15,
+    "logo": "https://cdn.simpleicons.org/shopify/7AB55C",
+    "company": "Shopify",
+    "postedAt": "6 hours ago",
+    "title": "E-commerce UI Designer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Mid Level",
+    "rate": "$95/hr",
+    "location": "Pune, India"
+  },
+  {
+    "id": 16,
+    "logo": "https://cdn.simpleicons.org/dropbox/0061FF",
+    "company": "Dropbox",
+    "postedAt": "5 days ago",
+    "title": "Interaction Designer",
+    "jobType": "Contract",
+    "experienceLevel": "Senior Level",
+    "rate": "$100/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 17,
+    "logo": "https://cdn.simpleicons.org/paypal/003087",
+    "company": "PayPal",
+    "postedAt": "1 day ago",
+    "title": "UX Designer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Junior Level",
+    "rate": "$70/hr",
+    "location": "Chennai, India"
+  },
+  {
+    "id": 18,
+    "logo": "https://cdn.simpleicons.org/zoom/0B5CFF",
+    "company": "Zoom",
+    "postedAt": "7 days ago",
+    "title": "Visual Product Designer",
+    "jobType": "Part-Time",
+    "experienceLevel": "Mid Level",
+    "rate": "$80/hr",
+    "location": "Remote"
+  },
+  {
+    "id": 19,
+    "logo": "https://cdn.simpleicons.org/oracle/F80000",
+    "company": "Oracle",
+    "postedAt": "3 days ago",
+    "title": "UI Developer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Senior Level",
+    "rate": "$105/hr",
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 20,
+    "logo": "https://cdn.simpleicons.org/samsung/1428A0",
+    "company": "Samsung",
+    "postedAt": "Today",
+    "title": "Digital Experience Designer",
+    "jobType": "Full-Time",
+    "experienceLevel": "Mid Level",
+    "rate": "$90/hr",
+    "location": "Noida, India"
+  }
+]
