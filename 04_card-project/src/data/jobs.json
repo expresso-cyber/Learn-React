@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "logo": "https://cdn.simpleicons.org/amazon/000000",
+    "logo": "https://www.google.com/s2/favicons?domain=amazon.com&sz=128",
     "company": "Amazon",
     "postedAt": "5 days ago",
     "title": "Senior UI/UX Designer",
@@ -23,7 +23,7 @@
   },
   {
     "id": 3,
-    "logo": "https://cdn.simpleicons.org/adobe/FF0000",
+    "logo": "https://www.google.com/s2/favicons?domain=adobe.com&sz=128",
     "company": "Adobe",
     "postedAt": "1 day ago",
     "title": "Creative UI Designer",
@@ -34,7 +34,7 @@
   },
   {
     "id": 4,
-    "logo": "https://cdn.simpleicons.org/microsoft/00A4EF",
+    "logo": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
     "company": "Microsoft",
     "postedAt": "3 days ago",
     "title": "Frontend Developer",
@@ -78,7 +78,7 @@
   },
   {
     "id": 8,
-    "logo": "https://cdn.simpleicons.org/canva/00C4CC",
+    "logo": "https://www.google.com/s2/favicons?domain=canva.com&sz=128",
     "company": "Canva",
     "postedAt": "1 week ago",
     "title": "Visual Communication Designer",
@@ -133,7 +133,7 @@
   },
   {
     "id": 13,
-    "logo": "https://cdn.simpleicons.org/slack/4A154B",
+    "logo": "https://www.google.com/s2/favicons?domain=slack.com&sz=128",
     "company": "Slack",
     "postedAt": "4 days ago",
     "title": "Design Systems Specialist",
@@ -199,7 +199,7 @@
   },
   {
     "id": 19,
-    "logo": "https://cdn.simpleicons.org/oracle/F80000",
+    "logo": "https://www.google.com/s2/favicons?domain=oracle.com&sz=128",
     "company": "Oracle",
     "postedAt": "3 days ago",
     "title": "UI Developer",

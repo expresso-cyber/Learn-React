@@ -6,8 +6,10 @@ const App = () => {
   return (
     <>
     <div className="parent">
-      {jobs.map((job)=>{
-        return <Card 
+      {jobs.map((job,idx)=>{
+        console.log(idx)
+        return <div key={idx}>
+        <Card
         logo={job.logo} 
         company={job.company} 
         postedAt={job.postedAt} 
@@ -17,6 +19,7 @@ const App = () => {
         rate={job.rate} 
         location={job.location}
         />
+        </div>
       })}
     </div>
     </>
