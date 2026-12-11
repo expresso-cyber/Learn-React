@@ -1,0 +1,30 @@
+.box{
+  width: 500px;
+  height: 500px;
+  background-color: grey;
+}
+
+*{
+  padding: 0;
+  margin: 0;box-sizing: border-box;
+}
+
+.pages{
+  width: 100%;
+  height: 100vh;
+}
+
+.pages{
+  font-size: 30px;
+  color: white;
+}
+
+.page1{
+  background-color: rgb(143, 76, 76);
+}
+.page2{
+  background-color: rgb(139, 143, 76);
+}
+.page3{
+  background-color: rgb(76, 130, 143);
+}
