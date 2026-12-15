@@ -1,0 +1,55 @@
+.count{
+  font-size: 20px;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.btns{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+}
+
+.btn{
+  position: relative;
+  padding: 20px;
+  font-size: 20px;
+  margin: auto;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 1px 1px 2px grey;
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+
+}
+
+.btn::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(234, 155, 52, 0.953);
+  transform-origin: bottom;
+  transform: scaleY(0);
+  transition: transform 0.4s linear;
+  z-index: -1;
+}
+
+.btn:hover::before{
+  transform: scaleY(1);
+}
+
+.btn:active{
+  box-shadow: 0px 0px 0px white;
+}
+
+.btn:hover{
+  color: white;
+}
+
+.btns{
+  user-select: none;
+}
